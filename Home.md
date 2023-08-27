@@ -1,1 +1,1 @@
-Welcome to the inkbox wiki!
+Welcome to the InkBox OS wiki!
