@@ -19,7 +19,7 @@ Old tolino shine (so kobo glo) SD card:
 
 ![image](https://github.com/Kobo-InkBox/inkbox/assets/53944559/d5a17834-b2e4-47e5-9924-e8bbf3adc5e5)
 
-So yes, ~7 year old SD card is slower than newer once.
+So yes, ~7 year old SD card is slower than newer ones.
 Could replacing it improve performance? It depends on the CPU limit for it, quality of PCB traces, even linux kernel version. So maybe.
 
 ## My device is slow, in htop I see squashfuse processes
