@@ -1,6 +1,8 @@
 ## Could replacing the SD card improve performance?
 TLDR: maybe
+
 Long answer:
+
 Some benchmarks of some SD cards
 
 Very random green sandisk SD card:
