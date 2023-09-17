@@ -77,3 +77,28 @@ https://github.com/Szybet/eink-waveforms
 # Notes for other devices
 ### Tolino shine
 - A lot of glue, the front is very fragile...
+
+# FAQ
+### what's a flex cable? i know what a button and a usb port are
+Flex cables are the orange things on the PCB. They are sensitive and eassly damaged. For the kobo nia it's this one:
+
+![image](https://github.com/Kobo-InkBox/inkbox/assets/53944559/39872d6b-9bce-4e03-b812-cb8292046fe2)
+
+### avoid them, so make sure i don't stick picks/nails/things in there, and don't touch them, right? 
+Yes, while opening avoid those fragments of the case
+
+### i did watch some kobo disassembly videos, and someone had gloves. is that necessary, if i do a lot of things by touch? 
+1. Don't touch anything you don't need to
+2. Anti static gloves are good if you have them, if you don't just go touch some ground ( electrical one, not the dirt )
+
+### i can see they're prying. it looked like a lot started at the corner. i think someone said start by the power button, but that's wrong, right?
+1. near the corner, not exactly by the corner. The corners doesn't have so much support so it's easier to open them first
+2. You can damage things that are near or in the edge by poking them, obviously. So yes, avoid those places
+
+### which part is the battery connector? maybe skip that step for me
+The cable that goes out of the battery, for the nia it's this one:
+
+![image](https://github.com/Kobo-InkBox/inkbox/assets/53944559/9143e9f2-f92c-4912-825d-65be7a5a7367)
+
+### i guessed a wave form is the type of electric current that changes the ink, and i just looked it up.  it seems like it's a physical device that controls the electric current that changes the ink, right?
+We name the waveform the calibration for your screen. It's diffrent from device to device. If you would reed the INSTALL file, you would know that having a wrong calibration for your screen can damage it. If you don't know what the `Szybet/eink-waveforms` is talking about, skip the step. It's not needed, it will work for 99.99% of the time anyway. It's a risk, but a small one, so just be aware of it. Once again, everything *at your own risk, obviously*
