@@ -1,0 +1,3 @@
+### For the sd card, the instructions say a minimum of 4 gb. If I flash and put in a 32gb card, would that just give me more space to store data? Is there a maximum number?
+1. For maximum space, we aren't sure. Many things depend on this.
+2. You can definitely use a bigger SD card ( a faster one too, look up The performance wiki page... ) With additionall steps you can expand your book storage too. ( you need to do this manually, for now ) 
