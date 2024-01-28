@@ -86,14 +86,6 @@ process will begin.
 10 seconds and restart the device. The update process should continue
 normally.
 
-## Documentation
-
-A good place to learn about how InkBox works is the [general
-information](general_information "wikilink") page. See
-[:Category:InkBox](:Category:InkBox "wikilink") for all related
-documentation. See [:Category:Porting](:Category:Porting "wikilink") for
-all documentation related to porting InkBox to new devices.
-
 ## Community
 
 Join the official [Matrix
