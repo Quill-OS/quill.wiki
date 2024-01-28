@@ -17,8 +17,7 @@ the correct partition name first:
     ├─sdxp3                 128M
     └─sdxp4                 2.9G
 
-**Note:** It is **vital** to select the **right partition** or you risk
-**data loss**.
+**Note:** It is **vital** to select the **right partition** or you risk **data loss**. Your partition will propably have 500Mb instead of 2.9G. It's just the last partition and you touch only that one. No others
 
 3\. Make sure the partition sizes match the ones in bold above. Make
 **sure** to replace `sdxp4` with the **correct partition name** in all
@@ -60,3 +59,14 @@ Unmount the partition:
 Eject the microSD card, insert it into the ereader and put the cover
 back on. Power on the device. Now you should have the maximum possible
 space available for USB mode.
+
+### Another way of resizing it - easier but longer:
+Using gparted, fix and resize the last partition, then mount it and execute in it:
+```
+rm onboard
+dd if=/dev/zero of=onboard bs=1M count=2000 
+mkfs.vfat onboard
+```
+adjust values to your needs
+
+You can do the same thing inside the ereader via ssh when you are rooted (unmount onboard first!), but it will take longer
