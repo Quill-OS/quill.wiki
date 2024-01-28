@@ -15,9 +15,16 @@ unpriviledged user, to prevent external access to parts of the
 filesystem and increase security. They are also mounted read-only, with
 some exceptions.
 
-See [Category:User
-applications](https://inkbox.ddns.net/wiki/index.php?title=Category:User_applications)
-for a detailed presentation of some user applications.
+## Installation
+Just extract the application to where you mounted the ereader via USB in the `.apps` folder. Your `.apps` folder should look like:
+- `.apps.json` - optional, should generate itself after uploading your first app
+- `koreader` - folder that you extracted, inside it are
+  - `koreader` - folder in which should be nothing when you attach it as a usb device. Don't put things in here
+  - `app.json` - file that contains data about the app
+  - `koreader.isa` - compressed app package
+  - `koreader.isa.dgst` - signed key for the app
+
+This is how it should look. Check it if your program extracted it in that way
 
 ## Application package
 
