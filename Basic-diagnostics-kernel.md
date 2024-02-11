@@ -1,3 +1,4 @@
+### Basic diagnostics kernel is not the same thing as diagnostics mode. Those are 2 separate things. This on described on this page is more low level and has some other features
 ![Basic Diagnostics Kernel running on the Kobo Touch
 N905B](BDK_on_N905B.jpg "Basic Diagnostics Kernel running on the Kobo Touch N905B")
 This page describes the "Basic Diagnostics Kernel" that can be found on
