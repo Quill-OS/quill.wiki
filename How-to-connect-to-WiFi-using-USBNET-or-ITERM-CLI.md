@@ -44,3 +44,5 @@ Password root
 /usr/local/bin/wifi/connect_to_network.sh "ssid" "pass"
 
 Not sure if ssid needs "" or not
+
+Via shell iterm, look to /boot/flags and you can change the boot flags using nano without taking sd card out
