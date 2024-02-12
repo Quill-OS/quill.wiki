@@ -34,7 +34,7 @@ Download and unzip this file.
 
 Connect ereader to usb storage session. Move contents of unzipped file to the apps folder
 
-File structure should be apps-Iterm-contents
+File structure should be apps-Iterm-contents. (It might be apps-iterm-item-contents can't remember) 
 
 Go to apps. Launch Iterm. 
 Ssh root@127.0.0.1 
@@ -42,3 +42,5 @@ Password root
 
 /usr/local/bin/wifi/toggle.sh on
 /usr/local/bin/wifi/connect_to_network.sh "ssid" "pass"
+
+Not sure if ssid needs "" or not
