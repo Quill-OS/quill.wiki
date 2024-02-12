@@ -45,4 +45,4 @@ Password root
 
 Not sure if ssid needs "" or not
 
-Via shell iterm, look to /boot/flags and you can change the boot flags using nano without taking sd card out
+Via shell iterm, look to /boot/flags and you can change the boot flags using nano without taking sd card out. You can edit via ssh as well
