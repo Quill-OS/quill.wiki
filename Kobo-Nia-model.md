@@ -6,7 +6,7 @@ This switch is the same dimensions, same travel distance but different other spe
 
 Replacement
 
-https://www.digikey.co.nz/en/products/detail/c-k/KSS333G-LFG/2176565 
+https://www.digikey.co.nz/en/products/filter/tactile-switches/surface-mount-right-angle/197?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAG4B2UALgE4CuBIA9lANogAsADHKwEzsgC6hAA7koIAMpUAliQDmIAL6EArDADsiECkhVahRpBbc17ABzKAzAOGjIE6XMVKQyzUKhhh7yN2XOYmlIAJmIAtGDsEDZiIITkAJ5CuGLo2CgKCkA
 
 The original
  
