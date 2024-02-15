@@ -1,3 +1,5 @@
+### If this first method doesn't work, use the second one. Or just use the second on anyway...
+
 By default, InkBox comes with a **512 MB virtual partition** that can be
 accessed by PC via USB and be used to store eBooks and other user data.
 If you are using a microSD card **with more than 4 GB of capacity** and
