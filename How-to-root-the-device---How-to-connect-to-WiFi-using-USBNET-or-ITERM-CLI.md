@@ -1,18 +1,15 @@
+**This guide describes how to connect to wifi using usbnet or iterm app. For this you need a rooted kernel. How to root the device, rooting process, is also described here**
+
 Usbnet disables USB storage, to use USB storage again turn off ENABLE_USBNET flag. You may have to manually enter usb file manager mode in the inkbox settings. 
 
 Usbnet
 
-1 Turn Ereader off
-
-2 Take SD card out of ereader, connect to PC
-
-3 Mount the boot partition. Using either disk part on windows or on Linux by fdisk - l then sudo mount partition /mnt
-
-4 Change boot flag,  DIAGS_BOOT to true using nano on Linux by opening in the flags folder in a terminal and the command 'nano filename' .
-5 Put sd card back into ereader, keep it charged and reboot. Select reset options, click reset and root device.
-
-6. Wait for restoration to finish. Wait 5 minutes after restoration finishes and black screen appears. The turn on.
-
+1. Turn Ereader off
+2. Take SD card out of ereader, connect to PC
+3. Mount the boot partition. Using either disk part on windows or on Linux by fdisk - l then sudo mount partition /mnt
+4. Change boot flag,  DIAGS_BOOT to true using nano on Linux by opening in the flags folder in a terminal and the command 'nano filename' .
+5. Put sd card back into ereader, keep it charged and reboot. Select reset options, click reset and root device.
+6. Wait for restoration to finish. Wait 5 minutes after restoration finishes and black screen appears. Then turn it on.
 7. Set up device. Your device is now rooted and now able do things. Now change usbnet enable flag to true again by taking out sd card and connect it to pc, leave diag boot false. Put sd card back in. 
 
 8. On a Linux computer, run ip a in a terminal. 
