@@ -30,6 +30,6 @@ We are also looking for contributors ( Rust / C++ or anything really ), this pro
 
 ### How is battery and performance compared to stock?
 
-battery, as already mentioned is better in sleep. As for others, it depends on the app and use case. It could be improved, there is room and ideas for that for sure :D 
+battery, as already mentioned is better in sleep ( in my opinion ). As for others, it depends on the app and use case. It could be improved, there is room and ideas for that for sure :D 
 
 performance, well it depends on the app. We run xorg which is heavy as hell and it lags a bit, but it proved a point "It's possible". There is also room to improve this ( for example trade compression of filesystems for performance, a better SD card (there is a wiki page for it )).
