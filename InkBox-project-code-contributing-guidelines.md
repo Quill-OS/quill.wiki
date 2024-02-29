@@ -38,7 +38,7 @@ Comments must start with a capital letter.
 
 ## `clang-format`
 
-Do NOT use `clang-format`.
+When using clang-format ensure that you are using the `.clang-format` file in the root directory of the project to set the style.
 
 ## C/C++
 
@@ -81,6 +81,10 @@ guidelines.
 
 Use `camelCase` in C++. This applies also if you are inserting C into
 C++ code.
+
+#### Class names
+
+Use `UpperCamelCase` (aka `PascalCase`) for class names.
 
 #### `if` conditions
 
