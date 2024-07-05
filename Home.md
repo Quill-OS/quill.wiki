@@ -1,8 +1,8 @@
-Welcome to the InkBox OS wiki!
+Welcome to the Quill OS wiki!
 
-## What is InkBox?
+## What is Quill?
 
-InkBox is an open-source, fully-functional standalone operating system
+Quill is an open-source, fully-functional standalone operating system
 for some Kobo and Kindle eReaders. It makes use of Alpine Linux 3.10 and
 a custom user interface based on the Qt framework. Here are some of its
 features:
@@ -41,12 +41,12 @@ features:
 
 Please note that we take [**no
 responsibility**](https://github.com/Kobo-InkBox/inkbox/blob/master/LEGAL.md)
-should problems arise when you install InkBox on your device.
+should problems arise when you install Quill on your device.
 
 1.  [Download the latest distribution
     image](http://23.163.0.39/bundles/inkbox/native/) for your device.
       
-    To flash InkBox to your eReader we need access to the internal
+    To flash Quill to your eReader we need access to the internal
     microSD card.
 
     **Warning:** Be careful! There is a risk of causing **physical
@@ -60,11 +60,11 @@ should problems arise when you install InkBox on your device.
     **any data on your ereader will be permanently lost**. To prevent
     this, you can make a **full backup of the microSD card** or **use a
     different microSD card** instead.
-3.  Use [balenaEtcher](https://www.balena.io/etcher) to flash the InkBox
+3.  Use [balenaEtcher](https://www.balena.io/etcher) to flash the Quill
     image file to the card.
 4.  To setup InkBox, eject the microSD card from your PC and insert it
     in the ereader. Put the back cover on and power it on. It might take
-    a while to boot, so be patient. Setting InkBox up is easy; just
+    a while to boot, so be patient. Setting Quill up is easy; just
     follow the instructions on the screen.
 
 ## Update
@@ -76,7 +76,7 @@ the latest version if one is available.
 release](http://23.163.0.39/bundles/inkbox/native/update/) for your
 device. Connect your ereader to your PC. Copy the `*.upd.isa` file to
 `[onboard storage]/.inkbox`, eject the device, then unplug the USB
-cable. InkBox should prompt you with an update dialog. Click on
+cable. Quill should prompt you with an update dialog. Click on
 "Update". If you pressed "Cancel" by accident, you can continue by going
 to `Settings -> Page 2 -> Update`. The Kobo will reboot and the update
 process will begin.
@@ -95,7 +95,7 @@ bit.
 
 ## Current Development Goals
 
-InkBox's main developer currently plans to extend support to the Kobo
+Quill's main developer currently plans to extend support to the Kobo
 Clara HD. Tolino devices that are rebranded Kobos might work with some
 images, or not.
 
