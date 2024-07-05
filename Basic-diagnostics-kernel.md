@@ -17,10 +17,10 @@ with two or more physical buttons. The current list is as follows:
 
 In the bootloader code of supported devices, there is a specific action
 triggered when the secondary button (e.g. Home button or brightness
-button) is pressed whilst the bootloader is still loading. In InkBox OS,
+button) is pressed whilst the bootloader is still loading. In Quill OS,
 this code has been modified so that it can load a different kernel,
 stored at a different sector of the MMC.  
-Usually, the default InkBox OS kernel load sector is `81920`. However,
+Usually, the default Quill OS kernel load sector is `81920`. However,
 when the secondary button is pressed, it changes to `19456`, at which
 position in the MMC is contained the BDK.  
 Here is a sample serial port log from a device booting the BDK:
