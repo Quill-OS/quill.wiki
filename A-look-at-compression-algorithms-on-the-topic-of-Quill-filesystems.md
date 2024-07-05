@@ -1,4 +1,4 @@
-Those are algorithms available on InkBox ( probably )
+Those are algorithms available on Quill ( probably )
 
 lz4 is too weak so i didn't cared at all
 
@@ -44,4 +44,4 @@ In xz there is also:
 -Xbcj filter1,filter2,...,filterN
     Compress using filter1,filter2,...,filterN in turn (in addition to no filter), and choose the best compression. Available filters: x86, arm, armthumb, powerpc, sparc, ia64. 
 ```
-It doesn't do anything in inkbox, at least for small archive that I have tested it against
+It doesn't do anything in Quill, at least for small archive that I have tested it against
