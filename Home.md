@@ -34,7 +34,7 @@ features:
 - Kobo Glo HD N437
 - Kobo Nia N306 (version A, see here:
   <https://github.com/Kobo-InkBox/inkbox/issues/47>)
-- Kobo Libra N873
+- ~~Kobo Libra H2O N873~~ Previously supported? Needs work.
 - Kindle Touch
 
 ## Installation
