@@ -33,7 +33,8 @@ features:
 - Kobo Aura (2nd Edition) N236
 - Kobo Glo HD N437
 - Kobo Nia N306 (version A had an issue, since closed, see here:
-  <https://github.com/Kobo-InkBox/inkbox/issues/47>)
+  <https://github.com/Kobo-InkBox/inkbox/issues/47>
+    If the serial number on the PCB ends in 4C2, use the n306c image) 
 - ~~Kobo Libra H2O N873~~ Previously supported? Needs work.
 - Kindle Touch
 
