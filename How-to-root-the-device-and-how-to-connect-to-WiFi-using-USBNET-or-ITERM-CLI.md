@@ -34,7 +34,7 @@ Connect ereader to usb storage session. Move contents of unzipped file to the ap
 File structure should be apps-Iterm-contents. (It might be apps-iterm-item-contents can't remember) 
 
 Go to apps. Launch Iterm. 
-Ssh root@127.0.0.1 
+ssh root@127.0.0.1 
 Password root
 
 /usr/local/bin/wifi/toggle.sh on
