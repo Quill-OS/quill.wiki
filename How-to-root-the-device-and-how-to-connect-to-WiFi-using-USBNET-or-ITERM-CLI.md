@@ -1,6 +1,6 @@
 **This guide describes how to connect to wifi using usbnet or iterm app. For this you need a rooted kernel. How to root the device, rooting process, is also described here**
 
-Usbnet disables USB storage, to use USB storage again turn off ENABLE_USBNET flag. You may have to manually enter usb file manager mode in the inkbox settings. 
+Usbnet disables USB storage, to use USB storage again turn off USBNET_ENABLE flag. You may have to manually enter usb file manager mode in the inkbox settings. 
 
 Usbnet
 
