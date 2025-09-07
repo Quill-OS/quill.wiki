@@ -63,6 +63,14 @@ should problems arise when you install Quill on your device.
     different microSD card** instead.
 3.  Use [balenaEtcher](https://www.balena.io/etcher) to flash the Quill
     image file to the card.   Alternately, use dd in the command line to copy the extracted image file to your card.
+
+> NOTE: If you are experience problems using the `dd` command from the documentation, try unpacking the .xz archive before using dd to transfer to the microSD card. For example:
+
+>`unxz inkbox-2.0-n236.xz`
+ 
+>`dd if=inkbox-2.0-n236 of=/dev/sdd bs=1M status=progress`
+
+
 4.  To setup InkBox, eject the microSD card from your PC and insert it
     in the ereader. Put the back cover on and power it on. It might take
     a while to boot, so be patient. Setting Quill up is easy; just
